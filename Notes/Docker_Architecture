@@ -1,0 +1,27 @@
+0. WHAT IS DOCKER ? 
+---> Application containerizer
+
+
+Architecture :
+Client -> Docker_Host -> Registry 
+
+Process: 
+1. Run commands via the Docker Client, such as :
+     -docker build, docker run, docker stop , docker pull 
+
+2. the Docker Daemon acts as a service , receives the command and execute it : it listens for Docker API requests and manages DOCKER OBJECTS such as images, containers, networks, and volumes, if the image is not in the local, Docker Daemon pulls it from the REGISTRY like DOCKERHUB? finally, by running an image, u get a container which is a running programm 
+
+(Images, Containers, Networks and Volumes are Docker Objects)
+
+IMPORTANT TERM:
+
+NAMESPACES: Docker uses a technology called namespaces to provide the isolated workspace called the container. When you run a container, Docker creates a set of NAMESPACES for that container. These namespaces provide a LAYER OF ISOLATION.
+
+Each aspect of a container runs in a seperate namespace and its access is limited to that namespace
+
+!!! No namspace can see things related to another namespace 
+
+
+
+
+
