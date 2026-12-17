@@ -10,6 +10,15 @@
 6. docker run --rm image tag ---> Run the image then automatically remove the container 
 Rmq: remove the container first if its running then the image 
 
+7. Interacting with the Container's shell: 
+docker run --rm -it --entrypoint sh container name 
+#-it --> gives a terminal to interact with with open inputs inside
+#sh = the container powershell
+#entrypoint 
+
+
+
+
 HOW TO BUILD AN IMAGE FROM A DOCKERFILE? $
 ---> docker build -t ("Tag") tag name -f dockerfile . 
 the . is the builder context : it looks inside the current project, and can use any files like app.py in order to run the commands in docker file like COPY app.py command
