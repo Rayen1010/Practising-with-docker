@@ -16,6 +16,13 @@ docker run --rm -it --entrypoint sh container name
 #sh = the container powershell
 #entrypoint 
 
+8. Override a container base command CMD
+--> docker run --rm image name -c "print("hi")"
+--> it will show only the hi
+
+9. env variable : -e NAME=Rayan as an argument 
+docker run --rm -e NAME=Rayan my-new-python-app:env_variables
+
 
 
 

@@ -1,5 +1,4 @@
-print ("Hello world")
-print ("This is a sample Python script.")
-for i in range(9):
-    print(i)
-    
+import os
+
+name = os.getenv("NAME", "World")
+print(f"Hello, {name}!")
