@@ -4,4 +4,11 @@
       -Running Containers, Stopped containers, Exited containers, Created but never started containers
 
 3. docker images   -> List of local images
-4. docker rm       ->  
+4. docker container rm container name or id       -> removing a container
+5. docker image rm image tag or id ---> removing an image 
+
+Rmq: remove the container first if its running then the image 
+
+HOW TO BUILD AN IMAGE FROM A DOCKERFILE? $
+---> docker build -t ("Tag") tag name -f dockerfile . 
+the . is the builder context : it looks inside the current project, and can use any files like app.py in order to run the commands in docker file like COPY app.py command
