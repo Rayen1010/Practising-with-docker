@@ -7,6 +7,7 @@
 4. docker container rm container name or id       -> removing a container
 5. docker image rm image tag or id ---> removing an image 
 
+6. docker run --rm image tag ---> Run the image then automatically remove the container 
 Rmq: remove the container first if its running then the image 
 
 HOW TO BUILD AN IMAGE FROM A DOCKERFILE? $
